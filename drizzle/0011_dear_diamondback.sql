@@ -1,0 +1,1 @@
+ALTER TABLE `categories` ADD `categoryScore` decimal(10,2) DEFAULT '0.00' NOT NULL;

@@ -1,0 +1,16 @@
+{
+  "query": "SHOW TABLES LIKE '%verification%';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2pnwc1PvmeHZMG5.root --database afiGQft5PytKLgHcXbxFNZ --execute SHOW TABLES LIKE '%verification%';",
+  "rows": [
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ (%verification%)": "ageVerifications"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ (%verification%)": "userVerifications"
+    }
+  ],
+  "messages": [],
+  "stdout": "Tables_in_afiGQft5PytKLgHcXbxFNZ (%verification%)\nageVerifications\nuserVerifications\n",
+  "stderr": "",
+  "execution_time_ms": 433
+}

@@ -1,0 +1,1 @@
+ALTER TABLE `subscriptionTiers` MODIFY COLUMN `benefits` json NOT NULL;

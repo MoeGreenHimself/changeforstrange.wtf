@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE IF NOT EXISTS verificationQueue (\n  id VARCHAR(100) NOT NULL PRIMARY KEY,\n  userId INT NOT NULL,\n  verificationId VARCHAR(100) NOT NULL,\n  priority VARCHAR(20) DEFAULT 'normal' NOT NULL,\n  status VARCHAR(20) DEFAULT 'pending' NOT NULL,\n  retryCount INT DEFAULT 0 NOT NULL,\n  maxRetries INT DEFAULT 3 NOT NULL,\n  error TEXT,\n  createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL,\n  startedAt TIMESTAMP,\n  completedAt TIMESTAMP,\n  updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP NOT NULL,\n  INDEX verificationQueue_userId (userId),\n  INDEX verificationQueue_status (status),\n  INDEX verificationQueue_priority (priority),\n  INDEX verificationQueue_createdAt (createdAt)\n)",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2pnwc1PvmeHZMG5.root --database afiGQft5PytKLgHcXbxFNZ --execute CREATE TABLE IF NOT EXISTS verificationQueue (\n  id VARCHAR(100) NOT NULL PRIMARY KEY,\n  userId INT NOT NULL,\n  verificationId VARCHAR(100) NOT NULL,\n  priority VARCHAR(20) DEFAULT 'normal' NOT NULL,\n  status VARCHAR(20) DEFAULT 'pending' NOT NULL,\n  retryCount INT DEFAULT 0 NOT NULL,\n  maxRetries INT DEFAULT 3 NOT NULL,\n  error TEXT,\n  createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL,\n  startedAt TIMESTAMP,\n  completedAt TIMESTAMP,\n  updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP NOT NULL,\n  INDEX verificationQueue_userId (userId),\n  INDEX verificationQueue_status (status),\n  INDEX verificationQueue_priority (priority),\n  INDEX verificationQueue_createdAt (createdAt)\n)",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 425
+}

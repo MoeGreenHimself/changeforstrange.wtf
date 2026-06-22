@@ -1,0 +1,94 @@
+{
+  "query": "SHOW TABLES;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2pnwc1PvmeHZMG5.root --database afiGQft5PytKLgHcXbxFNZ --execute SHOW TABLES;",
+  "rows": [
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "__drizzle_migrations"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "ageVerifications"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "categories"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "commentFlags"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "comments"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "contentPreferences"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "creatorEarnings"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "followers"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "liveStreams"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "notificationPreferences"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "notifications"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "storageConnections"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "storageProviders"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "streamKeys"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "streamingProfiles"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "subscriptionTiers"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "subscriptions"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "tips"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "uploadJobs"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "userProfiles"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "userRoles"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "userVerifications"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "userWallets"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "users"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "videoContentRatings"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "videoMetadata"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "videoTags"
+    },
+    {
+      "Tables_in_afiGQft5PytKLgHcXbxFNZ": "videos"
+    }
+  ],
+  "messages": [],
+  "stdout": "Tables_in_afiGQft5PytKLgHcXbxFNZ\n__drizzle_migrations\nageVerifications\ncategories\ncommentFlags\ncomments\ncontentPreferences\ncreatorEarnings\nfollowers\nliveStreams\nnotificationPreferences\nnotifications\nstorageConnections\nstorageProviders\nstreamKeys\nstreamingProfiles\nsubscriptionTiers\nsubscriptions\ntips\nuploadJobs\nuserProfiles\nuserRoles\nuserVerifications\nuserWallets\nusers\nvideoContentRatings\nvideoMetadata\nvideoTags\nvideos\n",
+  "stderr": "",
+  "execution_time_ms": 368
+}

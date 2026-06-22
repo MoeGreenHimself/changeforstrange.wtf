@@ -1,0 +1,1 @@
+ALTER TABLE `notifications` MODIFY COLUMN `type` enum('video_upload','creator_verified','new_follower','comment','live_stream','system','expiration_30_day_warning','expiration_7_day_warning','verification_expired') NOT NULL;

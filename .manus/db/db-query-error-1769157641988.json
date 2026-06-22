@@ -1,0 +1,15 @@
+{
+  "query": "CREATE TABLE IF NOT EXISTS streamKeys (\n  id VARCHAR(50) PRIMARY KEY,\n  creatorId INT NOT NULL,\n  key VARCHAR(255) NOT NULL UNIQUE,\n  createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL,\n  updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP NOT NULL,\n  revoked TINYINT DEFAULT 0 NOT NULL,\n  revokedAt TIMESTAMP,\n  INDEX streamKeys_creatorId (creatorId),\n  INDEX streamKeys_key_unique (key)\n);\n\nCREATE TABLE IF NOT EXISTS liveStreams (\n  id VARCHAR(50) PRIMARY KEY,\n  creatorId INT NOT NULL,\n  streamKeyId VARCHAR(50) NOT NULL,\n  title VARCHAR(255) NOT NULL,\n  isLive TINYINT DEFAULT 0 NOT NULL,\n  startedAt TIMESTAMP,\n  endedAt TIMESTAMP,\n  currentQuality VARCHAR(50) DEFAULT '720p',\n  bitrates TEXT,\n  thumbnailUrl VARCHAR(512),\n  createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL,\n  updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP NOT NULL,\n  INDEX liveStreams_creatorId (creatorId),\n  INDEX liveStreams_streamKeyId (streamKeyId)\n);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2pnwc1PvmeHZMG5.root --database afiGQft5PytKLgHcXbxFNZ --execute CREATE TABLE IF NOT EXISTS streamKeys (\n  id VARCHAR(50) PRIMARY KEY,\n  creatorId INT NOT NULL,\n  key VARCHAR(255) NOT NULL UNIQUE,\n  createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL,\n  updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP NOT NULL,\n  revoked TINYINT DEFAULT 0 NOT NULL,\n  revokedAt TIMESTAMP,\n  INDEX streamKeys_creatorId (creatorId),\n  INDEX streamKeys_key_unique (key)\n);\n\nCREATE TABLE IF NOT EXISTS liveStreams (\n  id VARCHAR(50) PRIMARY KEY,\n  creatorId INT NOT NULL,\n  streamKeyId VARCHAR(50) NOT NULL,\n  title VARCHAR(255) NOT NULL,\n  isLive TINYINT DEFAULT 0 NOT NULL,\n  startedAt TIMESTAMP,\n  endedAt TIMESTAMP,\n  currentQuality VARCHAR(50) DEFAULT '720p',\n  bitrates TEXT,\n  thumbnailUrl VARCHAR(512),\n  createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL,\n  updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP NOT NULL,\n  INDEX liveStreams_creatorId (creatorId),\n  INDEX liveStreams_streamKeyId (streamKeyId)\n);",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your TiDB version for the right syntax to use line 4 column 14 near \"VARCHAR(255) NOT NULL UNIQUE,",
+    "  createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL,",
+    "  updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP NOT NULL,",
+    "  revoked TINYINT DEFAULT 0 NOT NULL,",
+    "  revokedAt TIMESTAMP,",
+    "  INDEX streamKeys_creatorId (creatorId),",
+    "  INDEX streamKeys_key_unique (key)",
+    ")\""
+  ]
+}
